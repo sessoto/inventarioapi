@@ -1,0 +1,7 @@
+services:
+  api:
+    build: .
+    image: inventarioapi:1.0
+    ports:
+      - "8094:8080"
+    restart: unless-stopped
